@@ -1,6 +1,6 @@
 const { calcularEnergiaRestante } = require("../src/energia");
 const { recargarEnergia } = require("../src/recargarEnergia");
-const { costoTotalCombustible } = require("./costoTotalCombustible");
+const { costoTotalCombustible } = require("../src/costoTotalCombustible");
 
 test ('CalcularEnergiaREstante' , () => {
     const resultado = calcularEnergiaRestante(100,5,10)
